@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+  <form action="Thankyou.html" method="get">
+    <input type="hidden" name="user_id" value="USR-1001">
+    <table border="1" cellpadding="8" cellspacing="0">
+      <tr><th colspan="2">Registration</th></tr>
+      <tr>
+        <td><label for="first_name">First Name</label></td>
+        <td><input type="text" id="first_name" name="first_name" value="Rabab"
+          pattern="[A-Za-z ]+" title="Letters and spaces only" required></td>
+      </tr>
+      <tr>
+        <td><label for="last_name">Last Name</label></td>
+        <td><input type="text" id="last_name" name="last_name" value="Badr Attia"
+          pattern="[A-Za-z ]+" title="Letters and spaces only" required></td>
+      </tr>
+      <tr>
+        <td><label for="email">Email</label></td>
+        <td><input type="email" id="email" name="email"
+          placeholder="example@domain.com" required></td>
+      </tr>
+      <tr>
+        <td><label for="password">Password</label></td>
+        <td><input type="password" id="password" name="password"
+          pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z0-9]).{8,}"
+          title="At least 8 characters with uppercase, lowercase, number, and special character"
+          required></td>
+      </tr>
+      <tr>
+        <td><label for="repeat_password">Repeat Password</label></td>
+        <td><input type="password" id="repeat_password" name="repeat_password"
+          pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z0-9]).{8,}"
+          title="At least 8 characters with uppercase, lowercase, number, and special character"
+          required></td>
+      </tr>
+      <tr>
+        <td><label for="picture">User Picture</label></td>
+        <td><input type="file" id="picture" name="picture" accept="image/*"></td>
+      </tr>
+      <tr>
+        <td>Gender</td>
+        <td>
+          <label><input type="radio" name="gender" value="Male" required> Male</label>
+          <label><input type="radio" name="gender" value="Female" checked> Female</label>
+        </td>
+      </tr>
+      <tr>
+        <td><label for="faculty">Faculty</label></td>
+        <td>
+          <select id="faculty" name="faculty">
+            <option value="Computers and Information">Computers and Information</option>
+            <option value="Engineering">Engineering</option>
+            <option value="Science">Science</option>
+            <option value="Commerce">Commerce</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td>Interests</td>
+        <td>
+          <label><input type="checkbox" name="interests" value="Swimming"> Swimming</label><br>
+          <label><input type="checkbox" name="interests" value="Reading"> Reading</label><br>
+          <label><input type="checkbox" name="interests" value="Programming"> Programming</label><br>
+          <label><input type="checkbox" name="interests" value="Design"> Design</label>
+        </td>
+      </tr>
+      <tr>
+        <td><label for="phone">Phone Number</label></td>
+        <td><input type="tel" id="phone" name="phone" value="01019003514"
+          pattern="^01[0125][0-9]{8}$" maxlength="11"
+          title="11 digits starting with 010, 011, 012, or 015" required></td>
+      </tr>
+      <tr>
+        <td><label for="gpa">GPA</label></td>
+        <td><input type="number" id="gpa" name="gpa" value="2.0"
+          min="0" max="4" step="0.1" required></td>
+      </tr>
+      <tr>
+        <td><label for="dob">Date of Birth</label></td>
+        <td><input type="date" id="dob" name="dob" value="2007-02-22"></td>
+      </tr>
+      <tr>
+        <td><label for="about">About you</label></td>
+        <td><textarea id="about" name="about" rows="4" cols="30">Age: 20 years old</textarea></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+          <input type="checkbox" id="terms" name="terms" required>
+          <label for="terms">I agreed to the
+            <a href="terms.html" target="_blank">terms and conditions</a>
+          </label>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2" align="center">
+          <button type="submit">Submit</button>
+          <button type="reset">Reset</button>
+        </td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>
